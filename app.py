@@ -1,3 +1,5 @@
-print("Welcome to Student Management System")
+students = []
 
-print("Application started")
+def add_student(name):
+    students.append(name)
+    print(f"{name} added successfully")
